@@ -1,0 +1,1 @@
+IMPORTANTE: sube TODOS estos archivos juntos a la RAIZ del repositorio de GitHub: index.html, LEEME.txt y recuerdo-1.webp, recuerdo-2.webp, recuerdo-3.webp, recuerdo-4.webp. No metas las imagenes en una subcarpeta. Luego activa GitHub Pages en Settings > Pages.
